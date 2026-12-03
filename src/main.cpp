@@ -84,7 +84,7 @@ int main()
 
       case COMBINACION_3:
         // Prenden todos los LEDs juntos (D2, D3, D4 y D5)
-        PORTD = (PORTD & 0b11000011) | (1 << PD2) | (0 << PD3) | (1 << PD4) | (0 << PD5);
+        PORTD = (PORTD & 0b11000011) | (1 << PD2) | ( << PD3) | (1 << PD4) | (1 << PD5);
         break;
     }
   }
